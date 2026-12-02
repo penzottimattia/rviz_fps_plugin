@@ -6,7 +6,7 @@
 > - <mark>Added a `camera_placement` topic (`geometry_msgs/PoseStamped`): publishes the camera pose in the fixed frame, triggered with the **Space** key.</mark>
 > - <mark>Added a `sight` topic (`visualization_msgs/Marker`): a crosshair 0.5 m in front of the camera, republished while the mouse moves.</mark>
 >
-> <mark>**Demo:**</mark> The `camera_placement` and `sight` topics were used to aim a virtual sight (center of the camera) at the robot from inside rviz and "shoot" obstacles at it. The robot avoids them thanks to the [AIKIDO solver](https://github.com/sssa-human-robot-interaction-lab/sim) (collision-safe IK with impulsive obstacle dynamics), running in the [sim](https://github.com/sssa-human-robot-interaction-lab/sim) package.
+> <mark>**Demo:** The `camera_placement` and `sight` topics were used to aim a virtual sight (center of the camera) at the robot from inside rviz and "shoot" obstacles at it. The robot avoids them thanks to the [AIKIDO solver](https://github.com/sssa-human-robot-interaction-lab/sim) (collision-safe IK with impulsive obstacle dynamics), running in the [sim](https://github.com/sssa-human-robot-interaction-lab/sim) package.</mark>
 
 <p align="center"><img src="demo.gif" alt="Demo" width="640"></p>
 
