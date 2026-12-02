@@ -1,10 +1,10 @@
-<mark>
-**📌 In this fork** — branch `noetic`<br>
-**Useful for:** getting the current FPS-camera state out of rviz as ROS topics — e.g. to place a virtual camera or drive your own perception from the rviz viewpoint.<br>
-**Problems solved:**<br>
-• Added a `camera_placement` topic (`geometry_msgs/PoseStamped`): publishes the camera pose in the fixed frame, triggered with the **Space** key<br>
-• Added a `sight` topic (`visualization_msgs/Marker`): a crosshair 0.5 m in front of the camera, republished while the mouse moves
-</mark>
+> **📌 In this fork** — branch `noetic`
+>
+> <mark>**Useful for:** getting the current FPS-camera state out of rviz as ROS topics — e.g. to place a virtual camera or drive your own perception from the rviz viewpoint.</mark>
+>
+> <mark>**Problems solved:**</mark>
+> - <mark>Added a `camera_placement` topic (`geometry_msgs/PoseStamped`): publishes the camera pose in the fixed frame, triggered with the **Space** key.</mark>
+> - <mark>Added a `sight` topic (`visualization_msgs/Marker`): a crosshair 0.5 m in front of the camera, republished while the mouse moves.</mark>
 
 
 rviz_fps_plugin
