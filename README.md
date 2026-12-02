@@ -7,6 +7,12 @@
 > - <mark>Added a `sight` topic (`visualization_msgs/Marker`): a crosshair 0.5 m in front of the camera, republished while the mouse moves.</mark>
 
 
+## Demo
+
+The `camera_placement` and `sight` topics were used to aim a virtual camera at the robot from inside rviz and "shoot" obstacles at it. The robot avoids them thanks to the [AIKIDO solver](https://github.com/sssa-human-robot-interaction-lab/sim) (collision-safe IK with impulsive obstacle dynamics), running in the [sim](https://github.com/sssa-human-robot-interaction-lab/sim) package.
+
+<video src="demo.mp4" controls muted loop style="max-width: 640px;"></video>
+
 rviz_fps_plugin
 ===============
 
