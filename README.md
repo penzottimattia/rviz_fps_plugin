@@ -11,9 +11,7 @@
 
 The `camera_placement` and `sight` topics were used to aim a virtual camera at the robot from inside rviz and "shoot" obstacles at it. The robot avoids them thanks to the [AIKIDO solver](https://github.com/sssa-human-robot-interaction-lab/sim) (collision-safe IK with impulsive obstacle dynamics), running in the [sim](https://github.com/sssa-human-robot-interaction-lab/sim) package.
 
-<img src="demo.gif" alt="Demo" width="640">
-
-[▶ Full-quality video (mp4, ~800 KB)](demo.mp4)
+<p align="center"><img src="demo.gif" alt="Demo" width="640"></p>
 
 rviz_fps_plugin
 ===============
